@@ -5,8 +5,8 @@
 <br/>
 
 <div align="center">
-  **Decentralized. Risk-Managed. Secure.
-  The next generation stablecoin infrastructure.**
+  Decentralized. Risk-Managed. Secure.
+  The next generation stablecoin infrastructure.
 </div>
 
 <br/>
